@@ -1,0 +1,19 @@
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+
+# 环境变量
+.env
+
+# Buildozer（已废弃，不用了）
+.buildozer/
+bin/
+buildozer.spec
